@@ -1,10 +1,10 @@
 {
-  "version": "0.2.47",
+  "version": "0.2.48",
   "minimum_required_version": "0.0.1",
-  "mandatory": true,
-  "notes": "修正登入狀態反覆失效、下載出現「裝置驗證異常」的問題（強制更新，更新後請重新啟動），並調整日誌頁篩選排版與來源名稱。",
-  "zip_url": "https://github.com/1476523/BahaAD/releases/download/v0.2.47/BahaAD-0.2.47-win64.zip",
-  "zip_sha256": "5c5177a827ec01c2a2af5767f69cd9b16833066a213381c16bb9e63b1c88e99d",
-  "zip_size": 41426436,
-  "signature": "eB0qx58i/dNHW7rVIqX0tyAYWRtQIajHz0jKyICVcaPS7L0ZIEQNJE0PLc7LZtvLKo0wPkpKrOHE7klDMj+QAQ=="
+  "mandatory": false,
+  "notes": "新增番劇卡片的「限制／雙語／連載」標籤並放大卡片，中配公告只提示不影響更新判斷，修正排行榜封面空白與放大圖關不掉。",
+  "zip_url": "https://github.com/1476523/BahaAD/releases/download/v0.2.48/BahaAD-0.2.48-win64.zip",
+  "zip_sha256": "a65a49d11426c4409b5759f1bd2f5834a0f99c48f69b61ff1f662bbe72cc82b3",
+  "zip_size": 41444172,
+  "signature": "mRNORSeReIcrDPHeWuhQrL07jvxuNfK9OdmQcemCGAVj1Ngn7+Fq/sku1BkkbtrEPAkIYe/t/lcSgj5wK34sDA=="
 }
