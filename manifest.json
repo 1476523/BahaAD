@@ -1,10 +1,10 @@
 {
-  "version": "0.2.48",
+  "version": "0.2.49",
   "minimum_required_version": "0.0.1",
   "mandatory": false,
-  "notes": "新增番劇卡片的「限制／雙語／連載」標籤並放大卡片，中配公告只提示不影響更新判斷，修正排行榜封面空白與放大圖關不掉。",
-  "zip_url": "https://github.com/1476523/BahaAD/releases/download/v0.2.48/BahaAD-0.2.48-win64.zip",
-  "zip_sha256": "a65a49d11426c4409b5759f1bd2f5834a0f99c48f69b61ff1f662bbe72cc82b3",
-  "zip_size": 41444172,
-  "signature": "mRNORSeReIcrDPHeWuhQrL07jvxuNfK9OdmQcemCGAVj1Ngn7+Fq/sku1BkkbtrEPAkIYe/t/lcSgj5wK34sDA=="
+  "notes": "「限制」「雙語」標籤改以詳細頁為準：站方卡片沒標、詳細頁才看得出的番劇也會補上（需先有本機詳細頁快取）。",
+  "zip_url": "https://github.com/1476523/BahaAD/releases/download/v0.2.49/BahaAD-0.2.49-win64.zip",
+  "zip_sha256": "01126ffda1b0a682f53d79a3da7cbbfbf4a8b07f68df7611dfdb32eb292238a9",
+  "zip_size": 41451834,
+  "signature": "feLinUgkzCwF6YeVO9VYbMH9FImFzdNMJMQS9jLSkM8C1Al03dp/niwoByljlaUz8kCjDdJLLjelen5zcv3YAw=="
 }
