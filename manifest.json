@@ -1,10 +1,10 @@
 {
-  "version": "0.2.50",
+  "version": "0.2.51",
   "minimum_required_version": "0.0.1",
-  "mandatory": true,
-  "notes": "卡片標籤與集數同一行、排版模式每台裝置各自記住、完結偵測認得最後一話已播出、排行榜放大圖修正。",
-  "zip_url": "https://github.com/1476523/BahaAD/releases/download/v0.2.50/BahaAD-0.2.50-win64.zip",
-  "zip_sha256": "5e72f3ad2bd70ee1b8079c7bdbbd04083e8298660bf004d52d7bc27bf10b580e",
-  "zip_size": 41477488,
-  "signature": "lLBwfzAPVwSBtr50QY2ytNSUHix4FqIDjJJeTrRxnpIlrWkbaSom6zqpO4U3TAAqDK7WgKWSO3f+8zSRAsb/Bg=="
+  "mandatory": false,
+  "notes": "修正「本篇 全部下載」時，一季後段的集數被放進下一季資料夾的問題。",
+  "zip_url": "https://github.com/1476523/BahaAD/releases/download/v0.2.51/BahaAD-0.2.51-win64.zip",
+  "zip_sha256": "ff58b798697e732114206a62975561b2e6b224dbfd782afb2b724a7c88079c8b",
+  "zip_size": 41477100,
+  "signature": "Zdf2vmTCuv8DARG67e2ZJzDqosNd3LdQ2hQ+G03Wnn9lbtEo7xtH23k4H0hz4XHS+UzKht9L1UrFqeEBB98+CQ=="
 }
