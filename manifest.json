@@ -1,10 +1,10 @@
 {
-  "version": "0.2.51",
+  "version": "0.2.52",
   "minimum_required_version": "0.0.1",
   "mandatory": false,
-  "notes": "修正「本篇 全部下載」時，一季後段的集數被放進下一季資料夾的問題。",
-  "zip_url": "https://github.com/1476523/BahaAD/releases/download/v0.2.51/BahaAD-0.2.51-win64.zip",
-  "zip_sha256": "ff58b798697e732114206a62975561b2e6b224dbfd782afb2b724a7c88079c8b",
-  "zip_size": 41477100,
-  "signature": "Zdf2vmTCuv8DARG67e2ZJzDqosNd3LdQ2hQ+G03Wnn9lbtEo7xtH23k4H0hz4XHS+UzKht9L1UrFqeEBB98+CQ=="
+  "notes": "新增「偏好 1080P 時登入失效不下載低畫質」選項、修正日誌洗版、每日簽到日誌改中文、登入失效時簽到不再空跑重試。",
+  "zip_url": "https://github.com/1476523/BahaAD/releases/download/v0.2.52/BahaAD-0.2.52-win64.zip",
+  "zip_sha256": "1df2b8c552ee941a29e47150117067b8eaeb6d43517d2d57e67c26a67b5124e2",
+  "zip_size": 41487953,
+  "signature": "smhfKm1uQbBrb2gEiVWJq3SCiwKUt6mHvY18GmlpLjm7/pSG37g3RecL1YeyoPxOWt5gCg67WnepbRkSc3e8Dw=="
 }
