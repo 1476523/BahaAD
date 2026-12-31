@@ -1,10 +1,10 @@
 {
-  "version": "0.2.53",
+  "version": "0.2.54",
   "minimum_required_version": "0.0.1",
-  "mandatory": false,
-  "notes": "修正公告並列多部作品共用同一個動作（例如「《A》、《B》暫停更新」）時，只有最後一部被處置的問題。",
-  "zip_url": "https://github.com/1476523/BahaAD/releases/download/v0.2.53/BahaAD-0.2.53-win64.zip",
-  "zip_sha256": "44058919725cdd1a643f754a6db497b7228af9cf11daf8c4066caa0f0d7a74e3",
-  "zip_size": 41492655,
-  "signature": "woASXJ3x7VnGkVu5F8Ye5VFMrno9tqMNskz9obUlwiJl1nBjphASNnaf7b67Wo30StZcVC0DVRhM8eimgQ9SAg=="
+  "mandatory": true,
+  "notes": "修正新一季沿用舊網址的番劇（例如《貓與龍》）在新番快訊轉訂閱、網頁訂閱或通知中心重新訂閱後，被誤判完結並自動退訂的問題。",
+  "zip_url": "https://github.com/1476523/BahaAD/releases/download/v0.2.54/BahaAD-0.2.54-win64.zip",
+  "zip_sha256": "b2bad7cc03d18193ecd6e3697cff4501dbcc49860bdc7eebb4f5fbdd2511252c",
+  "zip_size": 41498159,
+  "signature": "pvFSrXCgZq6+AiBZnyCQteRQ8OaADe5Q2DMZF9huph/ZKs1q7yRiSruEFaD8VSgAa1bqOpVfn+Yk2ELLgsd3AA=="
 }
